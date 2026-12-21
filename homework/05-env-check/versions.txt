@@ -1,0 +1,15 @@
+# Task 5: env-check (Easy)
+# Next lesson we make a TypeScript project. You need Node and npm that work.
+#
+# - Open the Terminal. Run: node -v. Run: npm -v.
+# - Write the two results in versions.txt: the node version on the first line and the npm version on the second line.
+# - The node version must be v20.19 or newer in version 20, or v22.13 or newer. If it is older, install the LTS version from the Node.js website.
+# - Take a screenshot of the Terminal that shows both commands and their results. Save it in this folder as versions.png.
+# - If a command does not work, ask for help before the next lesson.
+#
+# Expected result:
+# versions.txt has two lines: for example v22.22.0 and 10.9.4
+# versions.png is in the folder
+
+paste the result of node -v here  v26.15.1
+paste the result of npm -v here   11.21.3
